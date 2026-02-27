@@ -1,0 +1,18 @@
+/* HomePage.module.css */
+.page { padding-bottom: 50px; }
+.hero {
+  background: linear-gradient(135deg, #0056b3 0%, #003366 100%);
+  color: white; padding: 4rem 5%; text-align: center; border-radius: 0 0 20px 20px;
+}
+.ctaBtn {
+  background: white; color: #0056b3; border: none; padding: 15px 30px;
+  font-size: 1.1rem; font-weight: bold; border-radius: 30px; cursor: pointer; margin-top: 20px;
+  transition: transform 0.2s;
+}
+.ctaBtn:hover { transform: scale(1.05); }
+.cases { padding: 2rem 5%; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px; margin-top: 20px;
+}

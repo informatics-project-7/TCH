@@ -1,0 +1,28 @@
+.header {
+  display: flex;
+  padding: 1rem 5%;
+  background: #0056b3;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  color:white;
+}
+
+@media (min-width: 769px) {
+  .header {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    justify-content: center;
+  }
+}

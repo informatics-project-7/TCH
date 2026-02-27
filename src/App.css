@@ -1,0 +1,42 @@
+/* App.css - Стили уровня приложения */
+
+/* Плавная прокрутка для всей страницы */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Убираем стандартные отступы у main */
+main {
+  width: 100%;
+  min-height: calc(100vh - 140px); /* Вычитаем высоту хедера и футера */
+}
+
+/* Анимация появления для всех страниц */
+main > * {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Стили для скроллбара (дополнение к index.css) */
+@media (prefers-color-scheme: dark) {
+  ::-webkit-scrollbar-track {
+    background: #1a1a1a;
+  }
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 768px) {
+  main {
+    min-height: calc(100vh - 120px);
+  }
+}

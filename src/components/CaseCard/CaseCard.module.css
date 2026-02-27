@@ -1,0 +1,79 @@
+.cardLink {
+  text-decoration: none !important;
+  color: inherit;
+  display: block;
+}
+
+.cardLink * {
+  text-decoration: none !important;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  height: 100%;
+}
+
+.cardLink:hover .card {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  padding: 20px;
+}
+
+.title {
+  font-size: 1.3rem;
+  color: #0056b3;
+  margin: 0 0 10px 0;
+}
+
+.shortDesc {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 15px 0;
+}
+
+.roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.roleTag {
+  background: #e8f0fe;
+  color: #0056b3;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.link {
+  color: #0056b3;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.cardLink:hover .link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

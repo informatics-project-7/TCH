@@ -1,0 +1,120 @@
+.page {
+  padding: 2rem 5%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.backLink {
+  color: #0056b3;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+  transition: opacity 0.2s;
+}
+
+.backLink:hover {
+  opacity: 0.8;
+}
+
+.case {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  padding: 30px;
+}
+
+.title {
+  font-size: 2rem;
+  color: #0056b3;
+  margin: 0 0 10px 0;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 1.2rem;
+  margin: 0 0 30px 0;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section h2 {
+  font-size: 1.3rem;
+  color: #333;
+  margin: 0 0 15px 0;
+  border-bottom: 2px solid #0056b3;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+.description {
+  line-height: 1.7;
+  color: #444;
+  font-size: 1.05rem;
+}
+
+.roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.roleTag {
+  background: #e8f0fe;
+  color: #0056b3;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.requirements {
+  padding-left: 20px;
+  color: #444;
+  line-height: 1.8;
+}
+
+.requirements li {
+  margin-bottom: 8px;
+}
+
+.notFound {
+  text-align: center;
+  padding: 5rem 0;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 1rem 5%;
+  }
+  
+  .imageWrapper {
+    height: 200px;
+  }
+  
+  .content {
+    padding: 20px;
+  }
+  
+  .title {
+    font-size: 1.5rem;
+  }
+}
