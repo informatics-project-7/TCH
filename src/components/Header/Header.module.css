@@ -8,13 +8,6 @@
   z-index: 100;
 }
 
-.logo {
-  font-weight: 800;
-  font-size: 1.2rem;
-  letter-spacing: 1px;
-  color:white;
-}
-
 @media (min-width: 769px) {
   .header {
     justify-content: flex-start;
@@ -24,5 +17,62 @@
 @media (max-width: 768px) {
   .header {
     justify-content: center;
+  }
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.link:hover {
+  opacity: 0.9;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 100%;
+  overflow: hidden;
+  color: white;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.divider {
+  width: 2px;
+  height: 30px;
+  background: rgba(255, 255, 255, 0.3);
+  flex-shrink: 0;
+}
+
+.siburLogo {
+  height: 35px !important;
+  width: auto !important;
+  max-width: 150px !important;
+  object-fit: contain !important;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .logo {
+    font-size: 1rem;
+  }
+  
+  .siburLogo {
+    height: 28px !important;
+    max-width: 120px !important;
+  }
+  
+  .divider {
+    height: 25px;
   }
 }

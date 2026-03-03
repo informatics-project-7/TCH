@@ -1,16 +1,86 @@
-/* RegistrationModal.module.css */
 .overlay {
-  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
-  display: flex; justify-content: center; align-items: center; z-index: 1000;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
 }
+
 .modal {
-  background: white; padding: 2rem; border-radius: 12px;
-  width: 90%; max-width: 500px; position: relative;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-height: 90vh;
+  overflow-y: auto;
 }
-.close { position: absolute; top: 10px; right: 15px; border: none; background: none; font-size: 1.5rem; cursor: pointer; }
-.form { display: flex; flex-direction: column; gap: 12px; }
-.input { padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; }
-.membersBlock { display: flex; flex-direction: column; gap: 8px; }
-.addBtn { background: #f0f0f0; border: 1px dashed #999; padding: 8px; cursor: pointer; border-radius: 6px; }
-.submitBtn { background: #0056b3; color: white; border: none; padding: 12px; border-radius: 6px; font-weight: bold; cursor: pointer; margin-top: 10px; }
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: none;
+  background: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.membersBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.addBtn {
+  background: #f0f0f0;
+  border: 1px dashed #999;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.addBtn:hover {
+  background: #e0e0e0;
+}
+
+.memberLimit {
+  font-size: 0.85rem;
+  color: #666;
+  text-align: right;
+  margin-top: 4px;
+}
+
+.submitBtn {
+  background: #0056b3;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.submitBtn:hover {
+  background: #004494;
+}

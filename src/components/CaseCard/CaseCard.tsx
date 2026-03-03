@@ -12,8 +12,14 @@ export const CaseCard = ({ data }: Props) => {
       <article className={styles.card}>
         <div className={styles.imageWrapper}>
           <img src={data.image} alt={data.title} className={styles.image} />
+          {data.partnerLogo && (
+            <div className={styles.partnerBadge}>
+              <img src={data.partnerLogo} alt={data.partner} className={styles.partnerLogo} />
+            </div>
+          )}
         </div>
         <div className={styles.content}>
+          <div className={styles.partner}>{data.partner}</div>
           <h3 className={styles.title}>{data.title}</h3>
           <p className={styles.shortDesc}>{data.shortDesc}</p>
           <div className={styles.roles}>
