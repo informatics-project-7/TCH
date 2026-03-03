@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { casesData } from '../../data/casesData';
 import styles from './RegistrationModal.module.css';
 
 interface Props {
@@ -12,7 +13,7 @@ export const RegistrationModal = ({ isOpen, onClose }: Props) => {
   const [captain, setCaptain] = useState('');
   const [members, setMembers] = useState<string[]>(['']);
 
-  const MAX_MEMBERS = 5;
+  const MAX_MEMBERS = 4;
 
   const addMember = () => {
     if (members.length < MAX_MEMBERS) {
@@ -41,14 +42,16 @@ export const RegistrationModal = ({ isOpen, onClose }: Props) => {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
       });
+      const data = await res.json();
+      
       if (res.ok) {
-        alert('Успешная регистрация!');
+        alert('✅ Успешная регистрация!');
         onClose();
       } else {
-        alert('Ошибка сервера');
+        alert(`❌ Ошибка: ${data.detail || 'Не удалось зарегистрироваться'}`);
       }
     } catch (err) {
-      alert('Нет соединения с сервером');
+      alert('❌ Нет соединения с сервером');
     }
   };
 
@@ -75,9 +78,11 @@ export const RegistrationModal = ({ isOpen, onClose }: Props) => {
             onChange={e => setCaseId(e.target.value)}
           >
             <option value="">Выберите кейс</option>
-            <option value="1">Умный город</option>
-            <option value="2">EdTech</option>
-            <option value="3">Эко-мониторинг</option>
+            {casesData.map((caseItem) => (
+              <option key={caseItem.id} value={caseItem.id}>
+                {caseItem.id}. {caseItem.partner} — {caseItem.title}
+              </option>
+            ))}
           </select>
 
           <input
