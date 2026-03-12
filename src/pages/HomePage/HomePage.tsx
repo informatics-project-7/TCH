@@ -10,8 +10,16 @@ export const HomePage = () => {
   return (
     <div className={styles.page}>
       <section className={styles.hero}>
-        <h1>Хакатон Трёх Столиц</h1>
-        <p>Объединяем таланты Москвы, Петербурга и Казани в Иннополисе.</p>
+        <div className={styles.logoWrapper}>
+          <img src="/About.svg" alt="Иннохакатон" className={styles.hackathonLogo} />
+        </div>
+        <p className={styles.subtitle}>
+          Объединяем таланты Москвы, Петербурга и Казани в Иннополисе
+        </p>
+        <p className={styles.description}>
+          Трёхдневный интенсив, где лучшие студенты решают реальные задачи 
+          от партнёров и создают инновационные решения будущего.
+        </p>
         <button className={styles.ctaBtn} onClick={() => setModalOpen(true)}>
           Зарегистрировать команду
         </button>

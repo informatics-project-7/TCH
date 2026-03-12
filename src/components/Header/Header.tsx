@@ -6,7 +6,7 @@ export const Header = () => {
     <header className={styles.header}>
       <Link to="/" className={styles.link}>
         <div className={styles.logoContainer}>
-          <h1 className={styles.logo}>HACKATHON 3 CAPITALS</h1>
+          <h1 className={styles.logo}>ИННОХАКАТОН ТРЁХ СТОЛИЦ</h1>
           <div className={styles.divider}></div>
           <img src="/sibur-logo.png" alt="SIBUR" className={styles.siburLogo} />
         </div>
