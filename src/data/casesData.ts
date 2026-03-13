@@ -68,6 +68,6 @@ export const casesData: Case[] = [
     roles: ["Data Science", "Backend", "Data Visualization", "Geospatial Analyst"],
     image: "Ozon_image.avif",
     partner: "Озон",
-    partnerLogo: "/ozon-logo.jpeg"
+    partnerLogo: "/ozon-logo.svg"
   }
 ];
