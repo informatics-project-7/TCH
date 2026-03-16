@@ -49,6 +49,7 @@ export const casesData: Case[] = [
     image: "/Ozon_image.avif",
     partner: "Озон",
     partnerLogo: "/ozon-logo.svg"
+<<<<<<< HEAD
   },
   {
     id: 5,
@@ -69,5 +70,7 @@ export const casesData: Case[] = [
     image: "/Beeline_image.avif",
     partner: "Билайн",
     partnerLogo: "/beeline-logo.png"
+=======
+>>>>>>> 53375de0291c24a4b08f78b2cbccdc9c66e8bbc6
   }
 ];
