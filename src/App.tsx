@@ -16,7 +16,7 @@ function App() {
         </Routes>
       </main>
       <footer className="footer">
-        <p>© 2026 Хакатон Трёх Столиц | Лицей Иннополис</p>
+        <p>© 2026 ИнноХакатон Трёх Столиц | Лицей Иннополис</p>
       </footer>
     </BrowserRouter>
   );

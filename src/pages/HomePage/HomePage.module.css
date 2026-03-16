@@ -26,7 +26,15 @@
 .subtitle {
   font-size: 1.3rem;
   opacity: 0.95;
+  margin: 0 0 0.5rem 0;
+}
+
+.date {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
   margin: 0 0 1.5rem 0;
+  letter-spacing: 0.5px;
 }
 
 .description {
@@ -87,6 +95,10 @@
   
   .subtitle {
     font-size: 1.1rem;
+  }
+  
+  .date {
+    font-size: 1rem;
   }
   
   .description {

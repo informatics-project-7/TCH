@@ -14,7 +14,10 @@ export const HomePage = () => {
           <img src="/About.svg" alt="Иннохакатон" className={styles.hackathonLogo} />
         </div>
         <p className={styles.subtitle}>
-          Объединяем таланты Москвы, Петербурга и Казани в Иннополисе
+          Объединяем таланты Москвы, Санкт-Петербурга и Казани в Иннополисе
+        </p>
+        <p className={styles.date}>
+          Дата проведения: 25–27 марта 2026
         </p>
         <p className={styles.description}>
           Трёхдневный интенсив, где лучшие студенты решают реальные задачи 
